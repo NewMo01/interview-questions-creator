@@ -46,15 +46,18 @@ Interactive docs:
 	- langChain
 	  
 ## Workflow
+    - using Fast Api to create our API
+    - upload a pdf file and generating results in txt file
+
+    Details:
 	- loading pdf file
 	- collect docs and create our context
     - making sure context tokens not exceeds MAX TOKENS
-    - create prompt and refine prompt for extract Questions
-    - count tokens
-    - give to LLM
+    - create prompt and refine prompt for extracting Questions
+    - creating chain to give prompt to LLM
     - get the Questions
     - chunking file and embedding
     - use FAISS (vector database)
     - use it as Retriver
     - send Question by Question to LLM and get Answers
-    - save result :  Questions + Answers in CSV
+    - save result :  Questions + Answers in TXT file
