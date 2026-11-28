@@ -1,7 +1,7 @@
 # Interview-Question-Creator-Project
 
 ### How to run ?
-1- Create an environment and activate it\n
+1- Create an environment and activate it ->
 2- Download packages
 
 using pip:
