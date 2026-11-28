@@ -1,5 +1,7 @@
 # Interview-Question-Creator-Project
 
+
+
 ## How to run ?
 
 ### 1- Create an environment and activate it -> Download packages
@@ -23,7 +25,7 @@ uv sync
 uv sync --no-dev
 ```
 
-### 3- run local server
+### 2- run local server
 
 ```
 cd project
