@@ -47,7 +47,8 @@ Interactive docs:
 	  
 ## Workflow
 	- loading pdf file
-	- divide into big chunks
+	- collect docs and create our context
+    - making sure context tokens not exceeds MAX TOKENS
     - create prompt and refine prompt for extract Questions
     - count tokens
     - give to LLM
