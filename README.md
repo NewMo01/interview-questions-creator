@@ -1,8 +1,8 @@
 # Interview-Question-Creator-Project
 
-### How to run ?
-1- Create an environment and activate it ->
-2- Download packages
+## How to run ?
+
+### 1- Create an environment and activate it -> Download packages
 
 using pip:
 ```
@@ -23,7 +23,7 @@ uv sync
 uv sync --no-dev
 ```
 
-3- run local server
+### 3- run local server
 
 ```
 cd project
@@ -36,14 +36,14 @@ Then open:
 Interactive docs:
     http://127.0.0.1:8000/docs
 
-### Tech Features:
+## Tech Features:
 	- Ollama Model (local)
 	- Embedding Model
 	- FAISS vector database
 	- Fast API
 	- langChain
 	  
-### Workflow
+## Workflow
 	- loading pdf file
 	- divide into big chunks
     - create prompt and refine prompt for extract Questions
